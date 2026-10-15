@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 // Check if the project is building inside GitHub Actions
 const isProd = process.env.NODE_ENV === 'production';
-const repoName = 'your-github-repo-name'; // Replace with your actual repository name
+const repoName = 'portfolio'; // Replace with your actual repository name
 
 const nextConfig: NextConfig = {
   // Only use export and basePath in production deployment
